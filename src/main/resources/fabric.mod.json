@@ -28,7 +28,7 @@
 	"depends": {
 		"fabricloader": ">=0.18.2",
 		"enderscape": ">=3.0.0",
-		"minecraft": ">=26.3 <26.4",
+		"minecraft": ">=26.4 <27.1",
 		"java": ">=25",
 		"fabric-api": "*"
 	}

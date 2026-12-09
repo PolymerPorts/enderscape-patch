@@ -23,6 +23,7 @@
     "mod.EnderscapeBlocksMixin",
     "mod.EnderscapeCreativeModeTabMixin",
     "mod.EnderscapeDataComponentsMixin",
+    "mod.EnderscapeDispenseBehaviorTypesMixin",
     "mod.EnderscapeEnchantmentEffectComponentsMixin",
     "mod.EnderscapeEntitiesMixin",
     "mod.EnderscapeEntityDataSerializersMixin",

@@ -1,5 +1,5 @@
 plugins {
-	id 'net.fabricmc.fabric-loom' version '1.16.+'
+	id 'net.fabricmc.fabric-loom' version '1.19.+'
 	id 'maven-publish'
 	id "com.modrinth.minotaur" version "2.+"
 }
@@ -62,24 +62,24 @@ dependencies {
 	implementation "net.fabricmc:fabric-loader:${project.loader_version}"
 
 	// Fabric API. This is technically optional, but you probably want it anyway.
-	implementation "net.fabricmc.fabric-api:fabric-api:${project.fabric_version}"
+	implementation "net.fabricmc.fabric-api:fabric-api:${project.fabric_api_version}"
 
-	implementation("maven.modrinth:enderscape:3.0.3+mc26.3") {
+	implementation("maven.modrinth:enderscape:3.0.7+mc26.4") {
 		exclude(group: "net.fabricmc")
 	}
 
-	implementation "dev.isxander:yet-another-config-lib:3.9.7+26.3-fabric"
-	implementation "maven.modrinth:lithostitched:2.0.5-fabric-26.3"
+	implementation "dev.isxander:yet-another-config-lib:3.9.11+26.4-fabric"
+	implementation "maven.modrinth:lithostitched:2.0.8+beta1-fabric-26.4"
 
 
-	implementation include('eu.pb4:factorytools:0.12.1+26.3')
-	implementation 'eu.pb4:polymer-core:0.18.4+26.3'
-	implementation ('eu.pb4:polymer-blocks:0.18.4+26.3')
-	implementation 'eu.pb4:polymer-resource-pack:0.18.4+26.3'
-	implementation ('eu.pb4:polymer-sound-patcher:0.18.4+26.3')
-	implementation 'eu.pb4:polymer-resource-pack-extras:0.18.4+26.3'
-	implementation ('eu.pb4:polymer-autohost:0.18.4+26.3')
-	implementation 'eu.pb4:polymer-virtual-entity:0.18.4+26.3'
+	implementation include('eu.pb4:factorytools:0.13.0+26.4')
+	implementation 'eu.pb4:polymer-core:0.19.0+26.4-rc-1'
+	implementation ('eu.pb4:polymer-blocks:0.19.0+26.4-rc-1')
+	implementation 'eu.pb4:polymer-resource-pack:0.19.0+26.4-rc-1'
+	implementation ('eu.pb4:polymer-sound-patcher:0.19.0+26.4-rc-1')
+	implementation 'eu.pb4:polymer-resource-pack-extras:0.19.0+26.4-rc-1'
+	implementation ('eu.pb4:polymer-autohost:0.19.0+26.4-rc-1')
+	implementation 'eu.pb4:polymer-virtual-entity:0.19.0+26.4-rc-1'
 
 
 	include(implementation(annotationProcessor("com.github.bawnorton.mixinsquared:mixinsquared-fabric:0.3.3")))

@@ -77,7 +77,7 @@ public class PacketHandler {
                     sound = EnderscapeBlockSounds.NEBULITE_ORE_IDLE_FAR;
                 }
 
-                float range = Mth.clamp((float) ((double) nebulite.getY() - mob.getY()), -8.0F, 0.0F) / 20.0F + Mth.nextFloat(level.getRandom(), 0.9F, 1.1F);
+                float range = Math.clamp((float) ((double) nebulite.getY() - mob.getY()), -8.0F, 0.0F) / 20.0F + Mth.nextFloat(level.getRandom(), 0.9F, 1.1F);
                 player.connection.send(new ClientboundSoundPacket(Holder.direct(sound), SoundSource.BLOCKS, nebulite.getX(), nebulite.getY(), nebulite.getZ(), range, range, 0));
             }
         } else if (payloadx instanceof ClientboundRubbleShieldCooldownSoundPayload payload) {
