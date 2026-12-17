@@ -26,9 +26,10 @@
 		"enderscape-polymer-patch.mixins.json"
 	],
 	"depends": {
-		"fabricloader": ">=0.18.2",
+		"fabricloader": ">=0.20.0",
 		"enderscape": ">=3.0.0",
 		"minecraft": ">=26.4 <27.1",
+		"polymer-core": ">=0.19.1",
 		"java": ">=25",
 		"fabric-api": "*"
 	}

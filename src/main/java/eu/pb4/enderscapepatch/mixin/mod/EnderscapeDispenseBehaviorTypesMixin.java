@@ -19,8 +19,7 @@ import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 public class EnderscapeDispenseBehaviorTypesMixin {
 
     @Inject(method = "register", at = @At("RETURN"))
-    private static void register(String string, MapCodec<DispenseBehavior> behavior, CallbackInfo ci) {
-        PolymerMapCodec.setOverlay((Registry) BuiltInRegistries.DISPENSE_BEHAVIOR_TYPE, (MapCodec) behavior,
-                (PolymerMapCodec) PolymerMapCodec.ofStatic(behavior, DropItemDispenseBehavior.INSTANCE));
+    private static void register(String string, MapCodec behavior, CallbackInfo ci) {
+        PolymerMapCodec.setOverlay((Registry) BuiltInRegistries.DISPENSE_BEHAVIOR_TYPE, behavior, DropItemDispenseBehavior.INSTANCE);
     }
 }

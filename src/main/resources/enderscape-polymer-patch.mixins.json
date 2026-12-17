@@ -30,6 +30,7 @@
     "mod.EnderscapeEnvironmentAttributesMixin",
     "mod.EnderscapeFluidsMixin",
     "mod.EnderscapeGameEventsMixin",
+    "mod.EnderscapeGameRulesMixin",
     "mod.EnderscapeItemsMixin",
     "mod.EnderscapeMixin",
     "mod.EnderscapeMobEffectsMixin",
